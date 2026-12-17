@@ -22,17 +22,22 @@
 
 <table>
 <tr>
-<td>
+<td width="55%" valign="top">
 
-🔭 **Currently building:** [Coorg Pantry System – Food & Spices](https://github.com/amalkb10) (full-stack e-commerce)
+<img src="assets/code.svg" alt="animated code" width="100%"/>
 
-👯 **Open to collaborating on:** open-source web apps, full-stack projects & e-commerce platforms
+</td>
+<td valign="top">
 
-🤝 **Looking for help with:** backend scaling, UI/UX polish & cloud deployment
+🔭 **Building:** Coorg Pantry System – Food & Spices (full-stack e-commerce)
+
+👯 **Collaborating on:** open-source web apps, full-stack & e-commerce
+
+🤝 **Need help with:** backend scaling, UI/UX polish, cloud deployment
 
 🌱 **Learning:** System Design · Docker · Selenium · AWS · Spring Boot
 
-💬 **Ask me about:** Full-Stack development, REST APIs & databases
+💬 **Ask me about:** Full-Stack, REST APIs & databases
 
 ⚡ **Fun fact:** I debug best with a strong cup of Coorg coffee ☕
 
@@ -81,10 +86,10 @@
 
 ---
 
-## 📈 Contribution Activity
+## 📈 Contribution Calendar
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amalkb10&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/f7b500/amalkb10" alt="contribution calendar" width="95%"/>
 </div>
 
 ---
