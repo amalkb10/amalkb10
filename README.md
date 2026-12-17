@@ -1,32 +1,44 @@
-<!-- Banner -->
+<!-- Animated wave header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:38bdf8,100:7c3aed&height=220&section=header&text=Amal%20K%20B&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Computer%20Vision%20%7C%20CSE%20Graduate%202026&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Amal K B banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Amal%20K%20B&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Coffee%20Enthusiast%20%E2%80%A2%20Coorg&descSize=18&descAlignY=60" width="100%" alt="header"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F5D4&center=true&vCenter=true&width=620&lines=Building+end-to-end+products;MERN+web+apps+%E2%80%A2+Vision+Transformers+%E2%80%A2+IoT;Teaching+machines+to+see+what+humans+miss;Open+to+software+engineering+roles" alt="Typing SVG" />
+<!-- Typing animation -->
+<a href="https://github.com/amalkb10">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=F7B500&center=true&vCenter=true&width=640&height=50&lines=Building+Full-Stack+Web+Apps+%E2%9A%A1;Crafting+REST+APIs+%26+Databases+%F0%9F%97%84%EF%B8%8F;Learning+System+Design%2C+Docker+%26+AWS+%E2%98%81%EF%B8%8F;Debugging+with+Strong+Coorg+Coffee+%E2%98%95" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://linkedin.com/in/amalkb10"><img src="https://img.shields.io/badge/LinkedIn-Amal_K_B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:amalkb10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/amalkb10?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=amalkb10&label=Profile%20Views&color=F7B500&style=flat-square" alt="views"/>
+<img src="https://img.shields.io/github/followers/amalkb10?label=Followers&style=flat-square&color=F7B500" alt="followers"/>
+<img src="https://img.shields.io/badge/Based%20in-Karnataka%2C%20India-1f6feb?style=flat-square&logo=googlemaps&logoColor=white" alt="location"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-```text
-👋 Hi, I'm Amal, a B.E. Computer Science graduate (Class of 2026)
-🎓 Coorg Institute of Technology
-📍 Coorg, Karnataka, India
-🔭 Building full-stack web apps and computer-vision systems
-🌱 Exploring model optimization (pruning & quantization) for embedded devices
-💼 Open to SDE / full-stack / AI engineering roles
-```
+<table>
+<tr>
+<td>
+
+🔭 **Currently building:** [Coorg Pantry System – Food & Spices](https://github.com/amalkb10) (full-stack e-commerce)
+
+👯 **Open to collaborating on:** open-source web apps, full-stack projects & e-commerce platforms
+
+🤝 **Looking for help with:** backend scaling, UI/UX polish & cloud deployment
+
+🌱 **Learning:** System Design · Docker · Selenium · AWS · Spring Boot
+
+💬 **Ask me about:** Full-Stack development, REST APIs & databases
+
+⚡ **Fun fact:** I debug best with a strong cup of Coorg coffee ☕
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -34,72 +46,23 @@
 
 <div align="center">
 
-**Frontend**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,bash,powershell&theme=dark" alt="languages"/>
 
-**Backend & Database**
+**Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=react,vue,vite,nodejs,express&theme=dark" alt="frameworks"/>
 
-**AI / ML & Vision**
+**Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,opencv" alt="AI ML" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,aws&theme=dark" alt="databases"/>
 
-**Embedded & IoT**
+**Data, ML & Tools**
 
-<img src="https://skillicons.dev/icons?i=arduino,cpp" alt="Embedded" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=pandas,numpy,tensorflow,selenium,latex,github,git&theme=dark" alt="tools"/>
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔬 <a href="https://github.com/amalkb10/AI-Surveillance-Unusual-Activity-Detection">AI Surveillance</a></h3>
-      <p>Vision Transformer model for unusual activity detection, pruned and quantized for embedded deployment.</p>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/amalkb10/Full-stack-project-Coorg-Pantry-System-Food-and-Spices">Coorg Pantry</a></h3>
-      <p>Full-stack MERN food ordering platform with authentication, cart, and a RESTful backend for Coorg-region products.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌦️ <a href="https://github.com/amalkb10/Weather-Monitoring-System-Using-Full-Stack-">Weather Monitoring System</a></h3>
-      <p>Dashboard with live weather API data, dynamic charts, and real-time updates.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐄 <a href="https://github.com/amalkb10/Smart-Livestock-Attendance-System">Smart Livestock Attendance</a></h3>
-      <p>Arduino + RFID IoT attendance tracker for livestock with automated sensor data logging.</p>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📝 <a href="https://github.com/amalkb10/smart-notes-study-assistant">Smart Notes Study Assistant</a></h3>
-      <p><!-- TODO: add one line describing what this project does --></p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -107,41 +70,53 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=amalkb10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalkb10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=amalkb10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=12" alt="stats"/>
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=amalkb10&theme=tokyonight&hide_border=true&layout=compact&border_radius=12" alt="top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=amalkb10&theme=tokyonight&hide_border=true&border_radius=12" alt="streak"/>
 
 </div>
 
-<!--
-  TIP: these cards show live data. If your numbers look small right now,
-  you can delete this whole section and add it back once your activity grows.
--->
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amalkb10&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="activity graph" width="100%"/>
+</div>
 
 ---
 
-## 💼 Experience
+## 🐍 Contribution Snake
 
-<!--
-  Add this ONLY if it is accurate, e.g.:
-
-  **Software / Research Intern, Organization Name** (Month Year to Month Year)
-  - What you built or worked on, in one line
-  - Technologies used
--->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amalkb10/amalkb10/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amalkb10/amalkb10/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/amalkb10/amalkb10/output/github-snake-dark.svg" />
+</picture>
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🌐 Let's Connect
 
 <div align="center">
 
-I'm actively looking for opportunities. Feel free to reach out!
-
-<a href="https://linkedin.com/in/amalkb10"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:amalkb10@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://linkedin.com/in/amal-k-b-25337a254"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:amalkb2910@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://instagram.com/_amal_kb_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://reddit.com/user/SouthInvestigator589"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/></a>
+<a href="https://pinterest.com/amalkb2004"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/></a>
+<a href="https://facebook.com/Amal%20K%20B"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:38bdf8,100:00f5d4&height=120&section=footer&text=Building%20end-to-end%20%E2%80%94%20one%20commit%20at%20a%20time&fontSize=16&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="footer" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
 
 </div>
+
+<!-- Animated wave footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer"/>
